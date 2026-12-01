@@ -1,6 +1,8 @@
 # Shake Nemo
 
-꽉 찬 정네모꼴로 제목에 쓰기 좋은 산세리프 가변 폰트입니다. [나눔스퀘어 네오](https://campaign.naver.com/nanumsquare_neo/)의 한글과 [DINish](https://github.com/playbeing/dinish)의 영문·숫자를 한 벌로 맞췄고, 9가지 굵기(100–900)를 제공합니다.
+글자가 네모 칸을 꽉 채워 제목에서 또렷하고 단단하게 보이는 디스플레이 산세리프 가변 폰트입니다. [나눔스퀘어 네오](https://campaign.naver.com/nanumsquare_neo/)의 한글과 [DINish](https://github.com/playbeing/dinish)의 영문·숫자를 한 벌로 맞췄고, 9가지 굵기(100–900)를 제공합니다.
+
+[소개 페이지](https://fonts.shake.st/nemo)에서 직접 써 볼 수 있습니다.
 
 ## 비례와 굵기
 
@@ -18,6 +20,21 @@
 - `woff2/` 웹용 WOFF2
 
 가변 조정 기능이 필요하면 `variable/`의 Shake Nemo Variable을 설치하세요. Word 같은 오피스 앱에서는 정적 폰트 사용을 권장합니다.
+
+## 웹폰트
+
+```html
+<link rel="stylesheet" href="https://fonts.shake.st/nemo/shake-nemo.css">
+```
+
+```css
+h1 {
+  font-family: "Shake Nemo", sans-serif;
+  font-weight: 800;
+}
+```
+
+웹폰트 `Shake Nemo`는 굵기 100–900 가변이라 `font-weight`에 750처럼 중간 굵기도 쓸 수 있습니다.
 
 ## 라이선스
 
