@@ -1,6 +1,5 @@
 Copyright 2026 The Shake Nemo Project Authors (https://github.com/shake-fonts/shake-nemo), with Reserved Font Name "Shake Nemo".
 Copyright (c) 2010, NAVER Corporation (https://www.navercorp.com/) with Reserved Font Name Nanum, Naver Nanum, NanumGothic, Naver NanumGothic, NanumMyeongjo, Naver NanumMyeongjo, NanumBrush, Naver NanumBrush, NanumPen, Naver NanumPen, Naver NanumGothicEco, NanumGothicEco, Naver NanumMyeongjoEco, NanumMyeongjoEco, Naver NanumGothicLight, NanumGothicLight, NanumBarunGothic, Naver NanumBarunGothic, NanumSquareRound, NanumBarunPen, MaruBuri, NanumSquareNeo.
-NanumSquare Neo: Copyright © 2022 NAVER Corp. Font Designed by Sandoll Inc.
 Copyright 2021-2024 The DINish Project Authors (https://github.com/playbeing/dinish)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
